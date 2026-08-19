@@ -2,15 +2,15 @@
 	"profiles": {
 		"Terraria": {
 			"commandName": "Executable",
-			"executablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader\\dotnet\\dotnet.exe",
-			"commandLineArgs": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader\\tModLoader.dll\"",
-			"workingDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader"
+			"executablePath": "G:\\SteamLibrary\\steamapps\\common\\tModLoader\\dotnet\\dotnet.exe",
+			"commandLineArgs": "\"G:\\SteamLibrary\\steamapps\\common\\tModLoader\\tModLoader.dll\"",
+			"workingDirectory": "G:\\SteamLibrary\\steamapps\\common\\tModLoader"
 		},
 		"TerrariaServer": {
 			"commandName": "Executable",
-			"executablePath": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader\\dotnet\\dotnet.exe",
-			"commandLineArgs": "\"C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader\\tModLoader.dll\" --server",
-			"workingDirectory": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader"
+			"executablePath": "G:\\SteamLibrary\\steamapps\\common\\tModLoader\\dotnet\\dotnet.exe",
+			"commandLineArgs": "\"G:\\SteamLibrary\\steamapps\\common\\tModLoader\\tModLoader.dll\" --server",
+			"workingDirectory": "G:\\SteamLibrary\\steamapps\\common\\tModLoader"
 		}
 	}
 }

@@ -1,11 +1,13 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
-	<!-- Import tModLoader mod properties (ruta absoluta ajustada) -->
-	<Import Project="C:\Program Files (x86)\Steam\steamapps\common\tModLoader\tMLMod.targets" />
+	<!-- Import tModLoader mod properties: usar variable TMLROOT si está definida, si no usar ruta por defecto -->
+	<Import Project="$(TMLROOT)\tMLMod.targets" Condition="Exists('$(TMLROOT)\tMLMod.targets')" />
+	<Import Project="C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader\\tMLMod.targets" Condition="Exists('C:\\Program Files (x86)\\Steam\\steamapps\\common\\tModLoader\\tMLMod.targets')" />
 
 	<!-- General -->
 	<PropertyGroup>
-		
+		<!-- Establecer TargetFramework por defecto para evitar errores de restore cuando no se obtiene de los targets -->
+		<TargetFramework>net8.0</TargetFramework>
 	</PropertyGroup>
 
 	<!-- Exclude legacy example projectiles/dusts from compilation to simplify migration -->
