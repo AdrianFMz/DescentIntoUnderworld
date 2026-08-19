@@ -361,3 +361,8 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+# Local Visual Studio and tModLoader config (machine-specific)
+Properties/launchSettings.json
+Directory.Build.props
+Directory.Build.props.user
+
